@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".LoginFragment"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="@color/back"
+    >
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Калькулятор"
+
+        android:textSize="50dp"
+        android:textColor="@color/white"
+        android:textStyle="bold">
+
+    </TextView>
+<ImageView
+    android:layout_width="match_parent"
+    android:layout_height="300dp"
+    android:background="@drawable/img">
+
+</ImageView>
+    <EditText
+        android:id="@+id/etLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Логин"
+        android:background="@drawable/style_edittext"
+        android:textColorHint="@color/black"
+        android:textColor="@color/black"
+        android:inputType="text"
+
+
+        android:padding="10dp"/>
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Пароль"
+        android:textColor="@color/black"
+        android:textColorHint="@color/black"
+        android:background="@drawable/style_edittext"
+        android:layout_marginTop="20dp"
+        android:padding="10dp"
+        android:inputType="textPassword"
+        android:layout_marginBottom="30dp"
+        />
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp"
+        android:text="Регистрация"
+        android:textSize="20dp"
+        android:background="@drawable/style_btn"
+        android:textColor="@color/white"
+        />
+
+</LinearLayout>
